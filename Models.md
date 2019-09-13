@@ -15,3 +15,21 @@
 - Extensions: ['PriorityReplayBuffer', 'DuelingNet', 'DoubleDQN', 'NoisyLayers']
 - with NUM_TRAININGS_PER_EPOCH=50
 - GAMMA=0.9
+
+## all_newlevels_v04
+- Maps: ['newlevel_0', 'new_level_1', 'new_level_2', 'new_level_3']
+- Extensions: ['PriorityReplayBuffer', 'DuelingNet', 'DoubleDQN', 'NoisyLayers']
+- with NUM_TRAININGS_PER_EPOCH=50
+- GAMMA=0.99
+- REPLAY_SIZE=100000
+- COLLECT_EXPERIENCE_SIZE=5000
+- SYNC_TARGET_NET_FRAMES=10000
+
+## all_newlevels_v05
+- Maps: ['newlevel_0', 'new_level_1', 'new_level_2', 'new_level_3']
+- Extensions: ['PriorityReplayBuffer', 'DuelingNet', 'DoubleDQN', 'NoisyLayers']
+- with NUM_TRAININGS_PER_EPOCH=50
+- GAMMA=0.99
+- REPLAY_SIZE=100000 (depending on all_newlevels_v04)
+- COLLECT_EXPERIENCE_SIZE=5000 (depending on all_newlevels_v04)
+- SYNC_TARGET_FRAMES=35000
