@@ -35,7 +35,7 @@
 - **SYNC_TARGET_FRAMES=35000**
 
 ## all_newlevels_v06
-- Maps: ['newlevel_0', 'new_level_1', 'new_level_2', 'new_level_3']
+- Maps: ['newlevel_2']
 - Extensions: ['PriorityReplayBuffer', 'DuelingNet', 'DoubleDQN', 'NoisyLayers']
 - with NUM_TRAININGS_PER_EPOCH=50
 - GAMMA=0.99
