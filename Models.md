@@ -54,3 +54,9 @@
 - GAMMA=0.99
 - **removed last conv layer**
 - **smaller dense layers**
+
+## all_newlevels_v08
+- **Maps: ['newlevel_0', 'new_level_1', 'new_level_2']**
+- Extensions: ['PriorityReplayBuffer', 'DuelingNet', 'DoubleDQN', 'NoisyLayers']
+- with NUM_TRAININGS_PER_EPOCH=50
+- GAMMA=0.99
