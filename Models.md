@@ -46,3 +46,11 @@
 - **GAME_TICK_SPEED = 100**
 - **2x4 Dense Layers** 
 - **LEARNING_RATE = 1e-3**
+
+## all_newlevels_v07
+- Maps: ['newlevel_0', 'new_level_1', 'new_level_2', 'new_level_3']
+- Extensions: ['PriorityReplayBuffer', 'DuelingNet', 'DoubleDQN', 'NoisyLayers']
+- **NUM_TRAININGS_PER_EPOCH=30**
+- GAMMA=0.99
+- **removed last conv layer**
+- **smaller dense layers**
