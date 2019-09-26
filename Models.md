@@ -69,7 +69,7 @@
 - **no regularization**
 
 ## all_newlevels_v10
-- **Maps: ['newlevel_0', 'new_level_1', 'new_level_2']**
+- **Maps: ['newlevel_0', 'new_level_1', 'new_level_2', 'new_level_3']**
 - Extensions: ['PriorityReplayBuffer', 'DuelingNet', 'DoubleDQN', 'NoisyLayers']
 - with NUM_TRAININGS_PER_EPOCH=50
 - GAMMA=0.99
@@ -77,7 +77,7 @@
 - **REPLAY_SIZE=1000000**
 
 ## all_newlevels_v11
-- **Maps: ['newlevel_0', 'new_level_1', 'new_level_2']**
+- **Maps: ['newlevel_0', 'new_level_1', 'new_level_2', 'new_level_3']**
 - Extensions: ['PriorityReplayBuffer', 'DuelingNet', 'DoubleDQN', 'NoisyLayers']
 - with NUM_TRAININGS_PER_EPOCH=50
 - **GAMMA=0.9**
