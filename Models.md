@@ -82,3 +82,13 @@
 - with NUM_TRAININGS_PER_EPOCH=50
 - **GAMMA=0.9**
 - **no regularization**
+- **REPLAY_SIZE=500000**
+
+## all_newlevels_v12
+- Maps: ['newlevel_0', 'new_level_1', 'new_level_2', 'new_level_3']
+- Extensions: ['PriorityReplayBuffer', 'DuelingNet', 'DoubleDQN', 'NoisyLayers']
+- with NUM_TRAININGS_PER_EPOCH=50
+- GAMMA=0.9
+- no regularization*
+- REPLAY_SIZE=500000
+- **more frames per second**
