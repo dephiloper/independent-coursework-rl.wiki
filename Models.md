@@ -89,6 +89,6 @@
 - Extensions: ['PriorityReplayBuffer', 'DuelingNet', 'DoubleDQN', 'NoisyLayers']
 - with NUM_TRAININGS_PER_EPOCH=50
 - GAMMA=0.9
-- no regularization*
+- no regularization
 - REPLAY_SIZE=500000
 - **more frames per second**
