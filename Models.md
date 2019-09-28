@@ -55,6 +55,8 @@
 - **removed last conv layer**
 - **smaller dense layers**
 
+GAME_INFORMATION_DELAY=1 -> GAME_INFORMATION_DELAY=0
+
 ## all_newlevels_v08
 - **Maps: ['newlevel_0', 'new_level_1', 'new_level_2']**
 - Extensions: ['PriorityReplayBuffer', 'DuelingNet', 'DoubleDQN', 'NoisyLayers']
