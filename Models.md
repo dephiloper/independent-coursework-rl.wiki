@@ -105,3 +105,56 @@ GAME_INFORMATION_DELAY=1 -> GAME_INFORMATION_DELAY=0
 - REPLAY_SIZE=50000
 - STEP_INTERVAL=0.2
 - SERVER_TICK_SPEED=50
+
+## all_newlevels_v14
+- Maps: ['newlevel_0', 'new_level_1', 'new_level_2', 'new_level_3']
+- Extensions: **none**
+- with NUM_TRAININGS_PER_EPOCH=50
+- GAMMA=0.95
+- no regularization
+- REPLAY_SIZE=50000
+- STEP_INTERVAL=0.2
+- SERVER_TICK_SPEED=50
+
+## all_newlevels_v15
+- Maps: ['newlevel_0', 'new_level_1', 'new_level_2', 'new_level_3']
+- Extensions: **['NoisyLayers']**
+- with NUM_TRAININGS_PER_EPOCH=50
+- GAMMA=0.95
+- no regularization
+- REPLAY_SIZE=50000
+- STEP_INTERVAL=0.2
+- SERVER_TICK_SPEED=50
+
+
+## all_newlevels_v16
+- Maps: ['newlevel_0', 'new_level_1', 'new_level_2', 'new_level_3']
+- Extensions: **['DoubleDQN', 'NoisyLayers']**
+- with NUM_TRAININGS_PER_EPOCH=50
+- GAMMA=0.95
+- no regularization
+- REPLAY_SIZE=50000
+- STEP_INTERVAL=0.2
+- SERVER_TICK_SPEED=50
+
+
+## all_newlevels_v17
+- Maps: ['newlevel_0', 'new_level_1', 'new_level_2', 'new_level_3']
+- Extensions: **['PriorityReplayBuffer', 'DoubleDQN', 'NoisyLayers']**
+- with NUM_TRAININGS_PER_EPOCH=50
+- GAMMA=0.95
+- no regularization
+- REPLAY_SIZE=50000
+- STEP_INTERVAL=0.2
+- SERVER_TICK_SPEED=50
+
+
+## all_newlevels_v18
+- Maps: ['newlevel_0', 'new_level_1', 'new_level_2', 'new_level_3', **'new_level_4', 'new_level_5'**]
+- Extensions: ['PriorityReplayBuffer', 'DuelingNet', 'DoubleDQN', 'NoisyLayers']
+- with NUM_TRAININGS_PER_EPOCH=50
+- GAMMA=0.95
+- no regularization
+- REPLAY_SIZE=50000
+- STEP_INTERVAL=0.2
+- SERVER_TICK_SPEED=50
