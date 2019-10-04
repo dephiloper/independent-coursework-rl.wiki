@@ -160,7 +160,7 @@ GAME_INFORMATION_DELAY=1 -> GAME_INFORMATION_DELAY=0
 - SERVER_TICK_SPEED=50
 
 ## all_newlevels_v19
-- Maps: [**hard_0**]
+- Maps: [**'hard_0'**]
 - Extensions: ['PriorityReplayBuffer', 'DuelingNet', 'DoubleDQN', 'NoisyLayers']
 - with NUM_TRAININGS_PER_EPOCH=50
 - GAMMA=0.95
